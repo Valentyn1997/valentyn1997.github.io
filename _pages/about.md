@@ -14,7 +14,7 @@ My research interests include
 - Causal Machine Learning / Treatment Effect Estimation
 - Causal Inference
 - Probabilistic Modelling
-- Semiparametric Inference
+- Semi-parametric Inference
 
 
 &nbsp;
@@ -22,6 +22,7 @@ My research interests include
 
 # News
 ### 2026
+- ✈️ [Dec 2026] Attending [NeurIPS 2026](https://nips.cc/Conferences/2026) in Paris, France
 - 🏁 [Oct 2026] Defended my PhD dissertation ['Uncertainty Quantification in Causal Machine Learning'](/talks/2026-10-26-talk-phd-defence/) (summa cum laude)
 - 🎤 [Oct 2026] Giving a talk 'Causal ML for treatment effect estimation' at the [MZES Social Science Data Lab, University of Mannheim](/talks/2026-10-14-mannheim/), Mannheim, Germany
 - 🏅 [Oct 2026] Designated as a top reviewer at [NeurIPS 2026](https://neurips.cc/Conferences/2026)
