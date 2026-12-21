@@ -22,7 +22,8 @@ My research interests include
 
 # News
 ### 2026
-- 📙 [Dec 2026] 3 papers accepted at ICLR 2027:
+- 📙 [Dec 2026] 3 papers accepted at ICLR 2027: [Debiased Prior-Data Fitted Networks for Amortized Bayesian Semi-Parametric Inference
+](/publications/2027-01-01-debiased-prior-data-fitted-networks-for-amortized-bayesian-semi-parametric-inference/), [OrthoGen: A Generative Orthogonal Learner for Time-Varying Treatments](/publications/2027-01-01-orthogen-a-generative-orthogonal-learner-for-time-varying-treatments/), [Orthogonal Learner for Estimating Heterogeneous Long-Term Treatment Effects](/publications/2027-01-01-orthogonal-learner-for-estimating-heterogeneous-long-term-treatment-effects/)
 - ✈️ [Dec 2026] Attending [NeurIPS 2026](https://nips.cc/Conferences/2026) in Paris, France
 - 🏁 [Oct 2026] Defended my PhD dissertation ['Uncertainty Quantification in Causal Machine Learning'](/talks/2026-10-26-talk-phd-defence/) (summa cum laude)
 - 🎤 [Oct 2026] Giving a talk 'Causal ML for treatment effect estimation' at the [MZES Social Science Data Lab, University of Mannheim](/talks/2026-10-14-mannheim/), Mannheim, Germany
